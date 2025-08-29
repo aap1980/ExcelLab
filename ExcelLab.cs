@@ -41,6 +41,8 @@ namespace ExcelLab
                 }
 
                 excelFile.Save();
+                excelFile?.Dispose();
+
                 MessageBox.Show("Cells have been updated and file saved.", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             catch (Exception ex)
