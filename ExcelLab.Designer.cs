@@ -82,6 +82,7 @@
             Controls.Add(tbFilePath);
             Name = "ExcelLab";
             Text = "ExcelLab";
+            FormClosing += ExcelLab_FormClosing;
             ResumeLayout(false);
             PerformLayout();
         }
